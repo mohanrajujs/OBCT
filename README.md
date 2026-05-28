@@ -1,4 +1,4 @@
-# Food Environment Mapping
+# Food Environment
 
 Python scripts for data acquisition, harmonisation, classification, validation, and EU-level analysis of urban food environments.
 
